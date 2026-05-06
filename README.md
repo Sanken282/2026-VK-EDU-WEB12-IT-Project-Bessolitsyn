@@ -283,9 +283,7 @@
 
 GET /api/v1/subscriptions?lat=55.75&lon=37.62
 
-**Запрос:** параметры в строку
-
-**Ответ (200):**
+**Запрос:**
 
 ```json
 {
@@ -314,7 +312,9 @@ GET /api/v1/subscriptions?lat=55.75&lon=37.62
 ```
 
 POST /api/v1/subscriptions
+
 **Запрос:**
+
 ```json
 {
 "subscription_id": "sub_1",
